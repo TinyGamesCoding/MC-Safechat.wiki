@@ -107,4 +107,4 @@ and finally, we define a group that contains a group which has a single chat:
 }
 ```
 
-And now that you know how to use the messages file, customize your Minecraft Safechat however you want, medium, rare, or well done.
+And now that you know how to use the message file, customize it however you want, medium, rare, or well done.
